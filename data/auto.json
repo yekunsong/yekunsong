@@ -1,0 +1,45 @@
+{
+  "owner": "yekunsong",
+  "items": [
+    {
+      "repo": "yekunsong.github.io",
+      "title": "yekunsong.github.io",
+      "period": "Updated Oct 2026",
+      "summary": "Personal site and blog",
+      "stack": "HTML",
+      "pinned_rank": 1
+    },
+    {
+      "repo": "Encore",
+      "title": "Encore",
+      "period": "Updated Nov 2026",
+      "summary": "Reopen Claude Code sessions cut off by a reboot, in one command",
+      "stack": "PowerShell",
+      "pinned_rank": 2
+    },
+    {
+      "repo": "Moyu",
+      "title": "Moyu",
+      "period": "Updated Nov 2026",
+      "summary": "A plain-text novel reader that hides inside Claude Code",
+      "stack": "TypeScript",
+      "pinned_rank": 3
+    },
+    {
+      "repo": "Packout",
+      "title": "Packout",
+      "period": "Updated Nov 2026",
+      "summary": "AI session migration across Claude Code, Codex, and Cursor",
+      "stack": "Go",
+      "pinned_rank": 4
+    },
+    {
+      "repo": "Mirror_Steps",
+      "title": "Mirror_Steps",
+      "period": "Updated Jul 2026",
+      "summary": "JavaFX mini game for an OOP course assignment",
+      "stack": "Java",
+      "pinned_rank": 5
+    }
+  ]
+}

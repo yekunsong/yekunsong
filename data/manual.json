@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Chatrix",
+    "url": "https://www.yanjutech.com/en",
+    "period": "Aug 2026 — present",
+    "card_summary": "Agent platform for enterprise websites",
+    "stack": "Vue 3 / Node.js / MySQL / RAG",
+    "cover": "assets/covers/chatrix.jpg"
+  },
+  {
+    "title": "Code Flow Map",
+    "url": "https://github.com/yekunsong/code-flow-map",
+    "period": "Jun 2026 — Aug 2026",
+    "card_summary": "Static-analysis architecture atlas",
+    "stack": "TypeScript / Vue",
+    "cover": "assets/covers/code-flow-map.jpg"
+  },
+  {
+    "title": "StreamWise",
+    "url": "",
+    "period": "May 2026 — Jul 2026",
+    "card_summary": "Content scoring and generation",
+    "stack": "GNN / RAG / RL",
+    "cover": "assets/covers/streamwise.jpg"
+  },
+  {
+    "title": "Defect Detection",
+    "url": "",
+    "period": "Sep 2025 — Jan 2026",
+    "card_summary": "Small-defect localization",
+    "stack": "PyTorch / YOLO / SAM",
+    "cover": "assets/covers/defect-detection.jpg"
+  },
+  {
+    "title": "Radiative Cooling",
+    "url": "",
+    "period": "Sep 2025 — Jan 2026",
+    "card_summary": "Inverse topology design",
+    "stack": "NSGA-II",
+    "cover": "assets/covers/radiative-cooling.jpg"
+  }
+]

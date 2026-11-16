@@ -1,0 +1,17 @@
+{
+  "yekunsong.github.io": {
+    "summary": "Personal site and blog"
+  },
+  "encore": {
+    "summary": "Reopen Claude Code sessions cut off by a reboot, in one command"
+  },
+  "moyu": {
+    "summary": "A plain-text novel reader that hides inside Claude Code"
+  },
+  "packout": {
+    "summary": "AI session migration across Claude Code, Codex, and Cursor"
+  },
+  "mirror_steps": {
+    "summary": "JavaFX mini game for an OOP course assignment"
+  }
+}

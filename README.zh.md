@@ -4,7 +4,7 @@
 
 计算机科学与技术本科在读，主要做大模型应用开发和计算机视觉实验。
 
-<picture class="strip"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="五张自动滑动的项目卡片：言矩、Code Flow Map、StreamWise、缺陷检测、辐射制冷"></picture>
+<picture class="strip"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="下方项目的自动滑动卡片"></picture>
 
 ### 项目
 
@@ -18,7 +18,7 @@
 
 ### 数据
 
-<p><picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=yekunsong&show_icons=true&bg_color=00000000&hide_border=true&disable_animations=true&title_color=ff7a5c&icon_color=ff7a5c&text_color=9198a1"><img src="https://github-readme-stats-eight-theta.vercel.app/api?username=yekunsong&show_icons=true&bg_color=00000000&hide_border=true&disable_animations=true&title_color=d2452e&icon_color=d2452e&text_color=6e7681" height="160" alt="GitHub 统计"></picture> <picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=ff7a5c&fire=ff7a5c&currStreakLabel=9198a1&sideLabels=9198a1&dates=9198a1&currStreakNum=9198a1&sideNums=9198a1"><img src="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=d2452e&fire=d2452e&currStreakLabel=6e7681&sideLabels=6e7681&dates=6e7681&currStreakNum=6e7681&sideNums=6e7681" height="160" alt="连续贡献天数"></picture></p>
+<p><picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=ff7a5c&fire=ff7a5c&currStreakLabel=9198a1&sideLabels=9198a1&dates=9198a1&currStreakNum=9198a1&sideNums=9198a1"><img src="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=d2452e&fire=d2452e&currStreakLabel=6e7681&sideLabels=6e7681&dates=6e7681&currStreakNum=6e7681&sideNums=6e7681" width="495" height="195" alt="连续贡献天数"></picture></p>
 
 ### 经历
 

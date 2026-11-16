@@ -1,0 +1,7 @@
+{
+  "owner": "yekunsong",
+  "exclude": ["yekunsong"],
+  "exclude_forks": true,
+  "max_auto": 12,
+  "user_agent": "soykng-profile-projects-sync"
+}

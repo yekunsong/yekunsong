@@ -4,7 +4,7 @@
 
 Computer Science and Technology undergraduate working on LLM applications and computer vision.
 
-<picture class="strip"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Five sliding project cards: Chatrix, Code Flow Map, StreamWise, Defect Detection, Radiative Cooling"></picture>
+<picture class="strip"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Sliding project cards for the projects listed below"></picture>
 
 ### Projects
 
@@ -18,7 +18,7 @@ Computer Science and Technology undergraduate working on LLM applications and co
 
 ### Numbers
 
-<p><picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=yekunsong&show_icons=true&bg_color=00000000&hide_border=true&disable_animations=true&title_color=ff7a5c&icon_color=ff7a5c&text_color=9198a1"><img src="https://github-readme-stats-eight-theta.vercel.app/api?username=yekunsong&show_icons=true&bg_color=00000000&hide_border=true&disable_animations=true&title_color=d2452e&icon_color=d2452e&text_color=6e7681" height="160" alt="GitHub statistics"></picture> <picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=ff7a5c&fire=ff7a5c&currStreakLabel=9198a1&sideLabels=9198a1&dates=9198a1&currStreakNum=9198a1&sideNums=9198a1"><img src="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=d2452e&fire=d2452e&currStreakLabel=6e7681&sideLabels=6e7681&dates=6e7681&currStreakNum=6e7681&sideNums=6e7681" height="160" alt="Current and longest contribution streak"></picture></p>
+<p><picture class="stat"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=ff7a5c&fire=ff7a5c&currStreakLabel=9198a1&sideLabels=9198a1&dates=9198a1&currStreakNum=9198a1&sideNums=9198a1"><img src="https://streak-stats.demolab.com?user=yekunsong&background=00000000&hide_border=true&ring=d2452e&fire=d2452e&currStreakLabel=6e7681&sideLabels=6e7681&dates=6e7681&currStreakNum=6e7681&sideNums=6e7681" width="495" height="195" alt="Current and longest contribution streak"></picture></p>
 
 ### Experience
 
